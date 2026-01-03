@@ -1,0 +1,52 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--background-color2); /* Preserved from main */
+  color: white;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar-brand a {
+  color: var(--navbar-link-color); /* Variable preserved from main */
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.navbar-links a {
+  color: var(--navbar-link-color); /* Variable preserved */
+  background-color: var(--background-color3);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+}
+
+.navbar-links a:hover {
+  background-color: rgba(255, 255, 255, 0.1); /* Hover effect preserved */
+}
+
+.nav-buttona {
+  background-color: var(--background-color3); /* Preserved from main */
+  color: var(--navbar-link-color);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+  margin-top: 0; /* Adjusted from main */
+}
+
+.nav-buttona:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
